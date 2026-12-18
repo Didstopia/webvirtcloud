@@ -4,7 +4,7 @@ django-icons==4.0.0
 django-login-required-middleware==0.6.1
 django-otp==1.0.6
 django-qr-code==2.2.0
-gunicorn==20.1.0
+gunicorn==22.0.0
 libsass==0.21.0
 libvirt-python==7.6.0
 lxml==4.6.3
